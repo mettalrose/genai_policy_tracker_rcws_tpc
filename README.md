@@ -44,7 +44,7 @@ We started with the list of journals in RCWS and TPC published by Doug Hesse (20
 
 **Update 1 (October 2026)**. We used the web search and browsing tools of Claude Opus 5.5 to check whether any journals that didn’t have a policy in January 2026 had recently published one. We instructed Claude to respect each website's robots.txt rules and any other restrictions on automated access and to keep its requests to a minimum so as not to burden any website's servers. We manually verified every result Claude found by checking the policies ourselves.
 
-**Update 2 (December 2026)**. We used the web search and browsing tools of Claude Opus 5.5 to check whether any journals that didn’t have a policy in January 2026 had recently published one. We instructed Claude to respect each website's robots.txt rules and any other restrictions on automated access and to keep its requests to a minimum so as not to burden any website's servers. We manually verified every result Claude found by checking the policies ourselves.
+**Update 2 (December 2026)**.After learning about new policies released by colleagues through social media, we used the web search and browsing tools of ChatGPT 6.2 to do a comprehensive search for any new policies released. We instructed ChatGPT to respect each website's robots.txt rules and any other restrictions on automated access and to keep its requests to a minimum so as not to burden any website's servers. We manually verified every result ChatGPT found by checking the policies ourselves.
 
 **Website Design (October 2026)** The website was designed by Anuj Gupta with assistance from Claude.
 
